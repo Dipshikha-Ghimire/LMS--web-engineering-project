@@ -113,7 +113,7 @@ export default function Signup() {
 
         <p className="text-sm text-center mt-8 text-slate-400">
           Already have an account? 
-          <Link to="/" className="text-[#a855f7] font-bold hover:underline ml-1">
+          <Link to="/login" className="text-[#a855f7] font-bold hover:underline ml-1">
             Log In
           </Link>
         </p>
